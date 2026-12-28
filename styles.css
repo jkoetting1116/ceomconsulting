@@ -206,7 +206,7 @@ p:last-child { margin-bottom: 0; }
   padding: 8px 2px;
 }
 .primary-nav a:not(.btn):hover,
-.primary-nav a[aria-current="page"] {
+.primary-nav a:not(.btn)[aria-current="page"] {
   color: var(--teal);
 }
 
