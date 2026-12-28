@@ -3,295 +3,566 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CEOM Consulting | Organizational Diagnostics &amp; Executive Advisory</title>
-  <meta name="description" content="CEOM Consulting helps CEOs and executives find out why capable people struggle to get important work done—tracing delays across decisions, handoffs, relationships, and technology." />
+  <title>CEOM Consulting — Organizational Capacity and AI Coaching</title>
+  <meta name="description" content="Explore how leadership development, simpler workflows and better AI judgment can help your existing team accomplish more." />
   <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://ceomconsulting.com/" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="CEOM Consulting" />
-  <meta property="og:title" content="CEOM Consulting | Why does it take so long to get good work out the door?" />
-  <meta property="og:description" content="CEOM follows the work across departments to find out where it stalls, what that costs, and what to change first." />
-  <meta property="og:url" content="https://ceomconsulting.com/" />
 
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,500&display=swap" />
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" />
-  <link rel="stylesheet" href="/styles.css?v=20261228b" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://ceomconsulting.com/#organization",
-        "name": "CEOM Consulting",
-        "url": "https://ceomconsulting.com/",
-        "description": "CEOM helps leaders find out why capable people struggle to get important work done—following work across departments, examining how leaders make decisions, and testing where better processes, stronger relationships, or technology can give people time back.",
-        "email": "me@jimkoetting.com",
-        "founder": { "@id": "https://ceomconsulting.com/team.html#jim-koetting" },
-        "sameAs": [
-          "https://www.jimkoetting.com",
-          "https://ceompublishing.com",
-          "https://cognitivedebt.io"
-        ]
-      },
-      {
-        "@type": "Person",
-        "@id": "https://ceomconsulting.com/team.html#jim-koetting",
-        "name": "Jim Koetting",
-        "url": "https://www.jimkoetting.com",
-        "worksFor": { "@id": "https://ceomconsulting.com/#organization" }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://ceomconsulting.com/team.html#maryann-camacho",
-        "name": "MaryAnn Camacho",
-        "worksFor": { "@id": "https://ceomconsulting.com/#organization" }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://ceomconsulting.com/team.html#jeff-spooneybarger",
-        "name": "Dr. Jeff Spooneybarger",
-        "worksFor": { "@id": "https://ceomconsulting.com/#organization" }
-      }
-    ]
-  }
-  </script>
+  <link rel="stylesheet" href="/styles.css?v=20261228v2" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="site-header">
+  <!-- Header -->
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="/" class="brand-logo-link" aria-label="CEOM Consulting Home"><img src="/ceom-consulting-logo.png" alt="CEOM Consulting" width="600" height="268" class="header-logo-img" /></a>
+      <a href="/" class="brand-logo-link" aria-label="CEOM Consulting Home">
+        <img src="/ceom-consulting-logo.png" alt="CEOM Consulting" width="600" height="268" class="header-logo-img" />
+      </a>
 
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="header-mobile-actions">
+        <a href="/contact.html" class="btn btn-primary btn-sm">Contact</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="/#approach">Our Approach</a>
         <a href="/diagnostic.html">Diagnostic</a>
         <a href="/how-we-help.html">How We Help</a>
         <a href="/team.html">Our Team</a>
-        <a href="/contact.html" class="btn btn-primary btn-sm">Discuss a diagnostic</a>
+        <a href="/contact.html" class="btn btn-primary btn-sm nav-desktop-cta">Start a Conversation</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- 01 / Opening Screen -->
-    <section class="page-hero">
-      <div class="container narrow">
-        <p class="eyebrow">CEOM Consulting · Organizational Diagnostics</p>
-        <h1>Why does it take so long to get good work out the door?</h1>
-        <p class="lead">
-          Your people know their jobs. You’ve invested in training and technology. Yet projects still
-          wait for decisions, teams redo work, and too much lands back on your desk. CEOM follows the
-          work to find out where it stalls, what that costs, and what to change first.
-        </p>
-        <div class="cta-row">
-          <a href="/contact.html" class="btn btn-primary">Discuss a diagnostic</a>
-          <a href="/diagnostic.html#deliverables" class="text-link">See what you’ll receive</a>
+    <!-- 04 / Homepage Opening -->
+    <section class="section section-dark">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow eyebrow-green">CEOM Consulting</p>
+          <h1>How much more could your company accomplish without adding another employee?</h1>
+          <p class="lead lead-light">
+            Imagine one person doing work that used to take two people, with two hours left in the
+            day to develop better judgment, learn a new skill or coach a colleague.
+          </p>
+          <p style="color: var(--white); font-weight: 600;">Where could that be possible in your business?</p>
+          <p class="lead-light">
+            We work with leaders and their teams to simplify the work, use AI where it helps and put
+            some of the time they gain back into developing people.
+          </p>
+          <div class="cta-row">
+            <a href="#workday-explorer" class="btn btn-green">Explore the Possibilities</a>
+            <a href="#practitioners" class="btn btn-outline-light">Meet the Team</a>
+          </div>
+          <p class="small-note-light" style="margin-top: 16px;">
+            An example to explore. What’s possible depends on the work and the quality your customers expect.
+          </p>
+        </div>
+
+        <figure class="art-figure">
+          <img
+            src="/ceom-hero-capacity.jpg"
+            alt="Editorial architectural illustration showing tangled gray friction paths entering a glass prism and emerging as one focused Apple Green stream of customer delivery alongside a rising arc of protected time for human learning and judgment."
+            width="1200"
+            height="675"
+            class="art-frame"
+            loading="eager"
+          />
+          <figcaption class="art-caption">
+            <span>Simplifying the work frees capacity for both delivery and human development.</span>
+            <a href="/ceom-hero-capacity.jpg" download="CEOM-Capacity-Keynote-16x9.jpg" class="text-link" style="font-size: 0.82rem;">Keynote still (16:9) ↓</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 05 / Recognition -->
+    <section class="section section-paper" id="the-problem">
+      <div class="container">
+        <div class="narrow">
+          <p class="eyebrow">Recognition</p>
+          <h2>What if your best people are the reason you can’t see the problem?</h2>
+          <p class="lead">
+            You see the result. How often do you see what it took to deliver it?
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="editorial-card">
+            <div class="card-icon-head">
+              <svg class="ceom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <span class="step-num">Hidden Rescue · 01</span>
+            </div>
+            <h3>The order ships on time</h3>
+            <p>The order ships on time because someone knows which approval to chase.</p>
+          </article>
+
+          <article class="editorial-card">
+            <div class="card-icon-head">
+              <svg class="ceom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 15l4-4 3 3 5-6"/></svg>
+              <span class="step-num">Hidden Rescue · 02</span>
+            </div>
+            <h3>The forecast is right</h3>
+            <p>The forecast is right because one manager catches the same error every month.</p>
+          </article>
+
+          <article class="editorial-card">
+            <div class="card-icon-head">
+              <svg class="ceom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1.5A5.5 5.5 0 0 1 10.5 13h3a5.5 5.5 0 0 1 5.5 5.5V20"/></svg>
+              <span class="step-num">Hidden Rescue · 03</span>
+            </div>
+            <h3>The customer stays</h3>
+            <p>The customer stays because your best employee steps in again.</p>
+          </article>
+        </div>
+
+        <div class="narrow">
+          <blockquote class="recognition-pull">
+            If those people took the same two weeks off, what would you learn about how your company runs?
+          </blockquote>
         </div>
       </div>
     </section>
 
-    <!-- 02 / Show the Problem -->
-    <section class="section section-alt" id="the-problem">
+    <!-- 06 / The CEOM Approach -->
+    <section class="section section-white" id="approach">
       <div class="container">
         <div class="narrow">
-          <p class="eyebrow">Where Work Stalls</p>
-          <h2>Everyone followed their own process. The order still stopped.</h2>
-          <p>
-            Sales says the order is ready. Engineering is waiting on a specification. Production has
-            already given the slot to another job. Everyone followed their own process—and the work
-            still sat idle while teams chased answers.
+          <p class="eyebrow">The CEOM Approach</p>
+          <h2>Recover. Multiply. Compound.</h2>
+          <p class="lead">
+            Better tools do not create lasting leverage on their own. Protecting development time is a leadership choice—and how teams turn one gain into the next.
           </p>
         </div>
 
-        <!-- Accessible Stalled Handoff Diagram (Explicitly Labeled Illustrative) -->
-        <figure class="handoff-box" aria-labelledby="handoff-caption">
-          <figcaption id="handoff-caption" class="handoff-label">Illustrative Example · Stalled Cross-Department Handoff</figcaption>
-
-          <div class="handoff-track" role="list">
-            <div class="handoff-step" role="listitem">
-              <div class="handoff-dept">01 · Sales</div>
-              <p>Marks the order “ready” and hands it off based on what the customer agreed to buy.</p>
-            </div>
-            <div class="handoff-arrow" aria-hidden="true">→</div>
-            <div class="handoff-step handoff-step-stall" role="listitem">
-              <div class="handoff-dept">02 · Engineering (Waiting)</div>
-              <p>Holds the work while waiting for a technical specification Sales did not know was missing.</p>
-            </div>
-            <div class="handoff-arrow" aria-hidden="true">→</div>
-            <div class="handoff-step" role="listitem">
-              <div class="handoff-dept">03 · Production</div>
-              <p>Reassigns the open build slot to another job because no confirmed release date arrived.</p>
-            </div>
-          </div>
-
-          <p class="handoff-question">
-            Who was responsible for deciding the order was ready to build?
-          </p>
+        <figure class="art-figure" style="margin-top: 28px;" id="approach-visual-slot">
+          <img
+            src="/ceom-compound-judgment.jpg"
+            alt="Minimalist editorial illustration of three ascending stages: untangling workflow friction, guiding AI speed through human judgment, and compounding decisions across rising cycles."
+            width="1200"
+            height="675"
+            class="art-frame-light"
+            loading="lazy"
+          />
+          <figcaption class="art-caption art-caption-light">
+            <span>From untangling friction to guiding AI with judgment—then compounding what the team learns.</span>
+          </figcaption>
         </figure>
 
-        <div class="grid-3" style="margin-top: 28px;">
-          <div class="card">
-            <h3>“Every decision comes back to me.”</h3>
-            <p class="muted">We look at who can approve work, what happens when someone disagrees, and how often leaders reverse decisions after a team has started.</p>
-          </div>
-          <div class="card">
-            <h3>“Our best people spend their week chasing answers.”</h3>
-            <p class="muted">We follow real handoffs between departments and compare what the sender thought was agreed with what the recipient believed they were asked to deliver.</p>
-          </div>
-          <div class="card">
-            <h3>“We bought AI tools. Where is the time we saved?”</h3>
-            <p class="muted">We measure the entire job—including review, correction, and approval. A faster first draft can leave the final delivery date unchanged.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+        <div class="cards-3">
+          <article class="approach-card">
+            <div class="card-icon-head">
+              <svg class="ceom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M8 11h6"/></svg>
+              <span class="step-num">01 · Recover</span>
+            </div>
+            <h3>Recover capacity</h3>
+            <p>
+              Find the approvals, conflicting instructions and workarounds that keep capable people
+              solving the same problem. Follow a real job from start to finish. Remove one obstacle
+              and measure what changes.
+            </p>
+          </article>
 
-    <!-- 03 / Explain the Engagement -->
-    <section class="section" id="engagement">
-      <div class="container narrow">
-        <p class="eyebrow">The Paid Diagnostic</p>
-        <h2>Start with evidence, not another generic program.</h2>
-        <p class="lead">
-          We start with one outcome you want to improve. We compare what leaders expect with what
-          people actually have to do, then trace the delays through decisions, handoffs, and
-          technology. You leave with a prioritized plan and a way to measure whether it works.
-        </p>
-        <p>
-          We use <strong>Cognitive Debt</strong> as a working explanation for the recurring effort
-          people spend reconstructing decisions, resolving conflicting instructions, and correcting
-          preventable mistakes—then test that explanation against real work and real timestamps.
-        </p>
+          <article class="approach-card">
+            <div class="card-icon-head">
+              <svg class="ceom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 9-8 9-8-9 8-9z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              <span class="step-num">02 · Multiply</span>
+            </div>
+            <h3>Multiply capacity</h3>
+            <p>
+              Simplify the job before automating it. Coach the team to use AI for work it can check,
+              recognize exceptions and know when a person needs to make the call.
+            </p>
+          </article>
+
+          <article class="approach-card approach-card-accent">
+            <div class="card-icon-head">
+              <svg class="ceom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h4v-4h4v-4h4V6h4"/><path d="M16 6h4v4"/></svg>
+              <span class="step-num">03 · Compound</span>
+            </div>
+            <h3>Compound capacity</h3>
+            <p>
+              Protect some of the time you gain. Use it for coaching, practice and reflection. Bring
+              the lesson back to the next job and see whether the team makes a better decision with
+              less help.
+            </p>
+          </article>
+        </div>
+
         <div class="cta-row">
-          <a href="/diagnostic.html" class="btn btn-secondary">How the diagnostic works</a>
-          <a href="/diagnostic.html#deliverables" class="text-link">See what you’ll receive</a>
+          <a href="/how-we-help.html" class="btn btn-primary">See How We Work</a>
         </div>
       </div>
     </section>
 
-    <!-- 04 / Show the People (Equal Visual Weight) -->
-    <section class="section section-alt" id="practitioners">
+    <!-- 07 / Interactive Workday Explorer -->
+    <section class="section section-paper" id="workday-explorer">
       <div class="container">
         <div class="narrow">
-          <p class="eyebrow">Our Team</p>
-          <h2>Three experienced practitioners examining the work together.</h2>
-          <p>
-            Rather than handing a complex organizational problem to a single lens, CEOM brings
-            productivity and technology, frontline operations, and leadership development into one
-            shared investigation.
+          <p class="eyebrow">Workday Explorer</p>
+          <h2>If AI gave everyone two hours back tomorrow, what would you do with them?</h2>
+          <p class="lead">
+            You could take on more customers, reduce overtime or give someone the time to learn a
+            skill the whole team depends on. Try a few possibilities.
           </p>
         </div>
 
-        <div class="grid-3" style="margin-top: 32px;">
-          <article class="team-card">
-            <div>
-              <h3>Jim Koetting</h3>
-              <p class="team-focus">Productivity and technology</p>
-              <p class="muted">
-                Examines where work slows down, which decisions require human judgment, and where
-                attention, communication, and practical AI can give people time back.
-              </p>
-            </div>
-            <p style="margin-top: 16px;"><a href="/team.html#jim-koetting" class="text-link">Read Jim’s full bio</a></p>
-          </article>
+        <div class="explorer-shell">
+          <div class="preset-row" role="group" aria-label="Explorer presets">
+            <button type="button" class="preset-btn is-active" id="preset-two-hour">Explore the two-hour example</button>
+            <button type="button" class="preset-btn" id="preset-own">Use my own numbers</button>
+            <button type="button" class="preset-btn" id="preset-reset">Reset</button>
+          </div>
 
-          <article class="team-card">
-            <div>
-              <h3>MaryAnn Camacho</h3>
-              <p class="team-focus">Frontline leadership and operations</p>
-              <p class="muted">
-                Brings three decades across engineering, sourcing, manufacturing, operations, and
-                customer service—drawing on the judgment of the people closest to the work.
-              </p>
-            </div>
-            <p style="margin-top: 16px;"><a href="/team.html#maryann-camacho" class="text-link">Read MaryAnn’s full bio</a></p>
-          </article>
+          <div class="explorer-grid">
+            <form id="workday-explorer-form" class="explorer-inputs" novalidate>
+              <div class="exp-field">
+                <label for="exp-hours"><span>Today’s workday</span><span class="muted">hours</span></label>
+                <input type="number" id="exp-hours" min="0.5" max="24" step="0.5" value="8" />
+                <span class="helper">Illustrative baseline workday (all ordinary duties in delivery time).</span>
+              </div>
 
-          <article class="team-card">
-            <div>
-              <h3>Dr. Jeff Spooneybarger</h3>
-              <p class="team-focus">Leadership development</p>
-              <p class="muted">
-                Focuses on the everyday leadership behaviors—from first-time supervisors to CEOs—that
-                determine whether teams communicate clearly, build trust, and execute reliably.
-              </p>
+              <div class="exp-field">
+                <label for="exp-dev"><span>Time protected for development</span><span class="muted">hours / day</span></label>
+                <input type="number" id="exp-dev" min="0" max="23.5" step="0.25" value="2" />
+                <span class="helper">Time reserved for coaching, practice, and building judgment (must be less than today’s workday).</span>
+              </div>
+
+              <div class="exp-field">
+                <label for="exp-mult"><span>Desired daily output</span><span class="muted">multiple of today</span></label>
+                <input type="number" id="exp-mult" min="0.1" max="10" step="0.1" value="2" />
+                <span class="helper">1 = unchanged daily output; 2 = twice today’s daily output.</span>
+              </div>
+
+              <div class="exp-field">
+                <label for="exp-days"><span>Working days per year</span><span class="muted">whole days</span></label>
+                <input type="number" id="exp-days" min="1" max="366" step="1" value="250" />
+              </div>
+
+              <div class="alert-error" id="exp-error" role="alert" hidden></div>
+            </form>
+
+            <div class="explorer-results" aria-live="polite">
+              <div class="exp-metrics-grid">
+                <div class="exp-metric">
+                  <div class="exp-metric-label">Time available to deliver the work</div>
+                  <div class="exp-metric-val" id="out-delivery">6 hours</div>
+                </div>
+                <div class="exp-metric">
+                  <div class="exp-metric-label">Required output per hour</div>
+                  <div class="exp-metric-val exp-metric-val-green" id="out-rate">2.67×</div>
+                </div>
+                <div class="exp-metric">
+                  <div class="exp-metric-label">Annual development time per person</div>
+                  <div class="exp-metric-val" id="out-annual-dev">500 hrs</div>
+                </div>
+              </div>
+
+              <div class="day-bars">
+                <div>
+                  <div class="day-bar-label">
+                    <span>Today</span>
+                    <span id="bar-today-label">8 hrs delivery · 0 hrs protected</span>
+                  </div>
+                  <div class="day-track" aria-hidden="true">
+                    <div class="day-seg-delivery" style="width: 100%;"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="day-bar-label">
+                    <span>Proposed workday</span>
+                    <span id="bar-proposed-label">6 hrs delivery · 2 hrs protected</span>
+                  </div>
+                  <div class="day-track" aria-hidden="true">
+                    <div class="day-seg-delivery" id="bar-proposed-delivery" style="width: 75%;"></div>
+                    <div class="day-seg-dev" id="bar-proposed-dev" style="width: 25%;"></div>
+                  </div>
+                </div>
+                <div class="day-legend">
+                  <span><span class="legend-dot" style="background: #5a77a8;"></span>Delivery time (including review &amp; approvals)</span>
+                  <span><span class="legend-dot" style="background: var(--green);"></span>Protected development time</span>
+                </div>
+              </div>
+
+              <div class="example-callout" id="two-hour-callout">
+                <p style="font-weight: 700; color: var(--green); margin-bottom: 6px;">For the two-hour example</p>
+                <p>
+                  To deliver twice the work in six hours, each hour would have to produce about 2.67
+                  times what it produces today. Which parts of your work could change that much?
+                  Which still need a person’s full attention?
+                </p>
+              </div>
+
+              <details class="math-details">
+                <summary>How the math works</summary>
+                <p>Let <strong>H</strong> = baseline hours, <strong>D</strong> = protected development hours, <strong>M</strong> = desired daily output multiple, and <strong>W</strong> = working days per year.</p>
+                <ul>
+                  <li><strong>Delivery time</strong> = H − D (e.g., 8 − 2 = 6 hours)</li>
+                  <li><strong>Required hourly output</strong> = M × H ÷ (H − D) (e.g., 2 × 8 ÷ 6 = 2.67×; with unchanged output M = 1 and D = 2, it is 1.33×; with D = 0 and M = 1, it is 1×)</li>
+                  <li><strong>Annual development time per person</strong> = D × W (e.g., 2 × 250 = 500 hours)</li>
+                </ul>
+              </details>
+
+              <div class="cta-row" style="margin-top: 20px;">
+                <a href="/contact.html?interest=workflow" class="btn btn-green">Bring Us One Workflow</a>
+              </div>
             </div>
-            <p style="margin-top: 16px;"><a href="/team.html#jeff-spooneybarger" class="text-link">Read Jeff’s full bio</a></p>
-          </article>
+          </div>
+
+          <noscript>
+            <p class="small-note" style="margin-top: 16px;">
+              <strong>Static worked example:</strong> In an 8-hour day with 2 hours protected for development and 2× desired daily output across 250 working days, delivery time is 6 hours, required hourly output is 2.67×, and annual protected development time is 500 hours per person.
+            </p>
+          </noscript>
+
+          <p class="small-note" style="margin-top: 20px;">
+            This example assumes the same quality and comparable work. Include review, corrections
+            and approvals in delivery time. The calculation shows what you would need to achieve. It
+            cannot predict what AI will deliver.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- 05 / Qualify and Invite -->
+    <!-- 08 / What Coaching Looks Like -->
+    <section class="section section-white" id="coaching-example">
+      <div class="container coaching-grid">
+        <div>
+          <span class="badge-illustrative">Illustrative example</span>
+          <h2>What would you do with those two hours on Tuesday?</h2>
+          <p>
+            Imagine a customer service team using AI to draft responses. The drafts arrive faster. A
+            supervisor still rewrites every answer involving a refund.
+          </p>
+          <p>
+            One afternoon the team takes two hours to work through recent cases. They compare what
+            the AI suggested, what the customer needed and why the supervisor made a different call.
+            A newer employee spots a conflict between two policies that everyone else had learned to
+            work around.
+          </p>
+          <p>
+            The manager clears up the policy. The team practices handling exceptions and agrees on
+            when to escalate. Next week they check repeat contacts, errors and supervisor reviews.
+          </p>
+          <p><strong>That’s what we mean by investing productivity gains in judgment.</strong></p>
+
+          <div class="quote-closing">
+            When output becomes unlimited, judgment becomes priceless.
+          </div>
+        </div>
+
+        <aside class="shift-card" aria-label="Comparison of faster draft versus better outcome">
+          <p class="eyebrow">What changed in two hours</p>
+          <div class="shift-row">
+            <p class="step-num" style="margin-bottom: 4px;">Before · Faster Drafts Only</p>
+            <h3>AI accelerates the inbox, not the resolution</h3>
+            <p class="small-note">Drafts appear in seconds, but conflicting policies keep routing every refund back to a supervisor for manual rewrites.</p>
+          </div>
+          <div class="shift-row">
+            <p class="step-num" style="margin-bottom: 4px;">During · Two Protected Hours</p>
+            <h3>Safe enough to surface a hidden conflict</h3>
+            <p class="small-note">A newer employee questions two conflicting policies—and the manager resolves the conflict instead of patching around it.</p>
+          </div>
+          <div class="shift-row">
+            <p class="step-num" style="margin-bottom: 4px;">Next Week · Measured Evidence</p>
+            <h3>Verified against real customer outcomes</h3>
+            <p class="small-note">The team checks repeat contacts, errors, and supervisor reviews before expanding the change.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 09 / Put the Practitioners in the Room -->
+    <section class="section section-paper" id="practitioners">
+      <div class="container">
+        <div class="narrow">
+          <p class="eyebrow">The Practitioners</p>
+          <h2>One business problem. Three people asking different questions.</h2>
+          <p class="lead">
+            We examine the same workflow from technology, frontline operations, and leadership
+            development—so you don’t get a software answer to a leadership problem, or a pep talk
+            for a broken process.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="practitioner-card">
+            <div>
+              <div class="monogram-head">
+                <span class="monogram-badge" aria-hidden="true">JK</span>
+                <div>
+                  <p class="practitioner-role">Productivity, technology &amp; business strategy</p>
+                  <h3 style="margin: 0;">Jim Koetting</h3>
+                </div>
+              </div>
+              <p class="practitioner-prompt">Where did the time go after the AI finished the draft?</p>
+              <p class="small-note">
+                Jim follows the work through review and delivery to see what changed for the business.
+              </p>
+            </div>
+            <p style="margin-top: 18px;"><a href="/team.html#jim-koetting" class="text-link">Read Jim’s full profile →</a></p>
+          </article>
+
+          <article class="practitioner-card">
+            <div>
+              <div class="monogram-head">
+                <span class="monogram-badge" aria-hidden="true">MC</span>
+                <div>
+                  <p class="practitioner-role">Operations &amp; frontline leadership</p>
+                  <h3 style="margin: 0;">MaryAnn Camacho</h3>
+                </div>
+              </div>
+              <p class="practitioner-prompt">What do the people closest to the customer already know?</p>
+              <p class="small-note">
+                MaryAnn looks for the workarounds that keep service moving and the reasons they became necessary.
+              </p>
+            </div>
+            <p style="margin-top: 18px;"><a href="/team.html#maryann-camacho" class="text-link">Read MaryAnn’s full profile →</a></p>
+          </article>
+
+          <article class="practitioner-card">
+            <div>
+              <div class="monogram-head">
+                <span class="monogram-badge" aria-hidden="true">JS</span>
+                <div>
+                  <p class="practitioner-role">Leadership development</p>
+                  <h3 style="margin: 0;">Dr. Jeff Spooneybarger</h3>
+                </div>
+              </div>
+              <p class="practitioner-prompt">What happens when someone questions the policy?</p>
+              <p class="small-note">
+                Jeff examines how leaders respond to disagreement and how those responses shape what people say next time.
+              </p>
+            </div>
+            <p style="margin-top: 18px;"><a href="/team.html#jeff-spooneybarger" class="text-link">Read Jeff’s full profile →</a></p>
+          </article>
+        </div>
+
+        <div class="cta-row">
+          <a href="/team.html" class="btn btn-primary">Meet Jim, MaryAnn and Jeff</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 & 11 / Diagnostic Invitation + Concise Shareable Sample Preview -->
+    <section class="section section-white" id="engagement">
+      <div class="container">
+        <div class="narrow">
+          <p class="eyebrow">Organizational Capacity Diagnostic</p>
+          <h2>Before you approve the next hire or software investment, what would you like to know?</h2>
+          <p class="lead">
+            Bring us one recurring problem worth solving. We’ll trace a recent example, compare the
+            accounts of the people involved and estimate the value of changing how the work gets done.
+          </p>
+          <div class="cta-row">
+            <a href="/diagnostic.html#sample" class="btn btn-primary">See a Sample Diagnostic</a>
+            <a href="/diagnostic.html" class="btn btn-outline">How the Diagnostic Works</a>
+          </div>
+        </div>
+
+        <article class="sample-dossier" style="margin-top: 36px;">
+          <div class="dossier-top">
+            <div>
+              <span class="badge-illustrative" style="margin-bottom: 8px;">Illustrative diagnostic excerpt · Fictional company and figures</span>
+              <h3 style="font-size: 1.5rem; margin: 0;">Should we hire another supervisor to handle refund approvals?</h3>
+            </div>
+            <a href="/diagnostic.html#sample" class="btn btn-ghost btn-sm">Open Full Shareable Sample →</a>
+          </div>
+
+          <div class="dossier-grid" style="margin-bottom: 0;">
+            <div class="dossier-panel">
+              <h3>Observed in this example</h3>
+              <p class="small-note">
+                400 refund cases/month × 12 minutes of supervisor review = 80 supervisor hours/month.
+                AI shortened drafting time, but two conflicting policy documents kept routing routine
+                cases to a supervisor.
+              </p>
+            </div>
+            <div class="dossier-panel">
+              <h3>Decision &amp; 90-day test</h3>
+              <p class="small-note">
+                Test one approved category before committing to another hire. Reconcile the policies,
+                coach one team, and expand only if quality holds and total work decreases overall.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 13 / Close -->
     <section class="section section-dark" id="qualify">
       <div class="container narrow">
-        <p class="eyebrow">Start a Conversation</p>
-        <h2>Are you willing to look at your own role in the problem?</h2>
-        <p>
-          We ask leaders to examine the decisions and habits that shape their teams’ work. If you’re
-          ready to do that, bring us one recurring problem you’d like to understand.
+        <p class="eyebrow eyebrow-green">Next Step</p>
+        <h2>Bring us the problem that keeps coming back.</h2>
+        <p class="lead lead-light">
+          We’ll ask what you’ve tried, what keeps happening and what would change if you solved it.
+          We’ll also ask you to examine the decisions and habits you control. That’s where leaders
+          can make a difference.
         </p>
         <div class="cta-row">
-          <a href="/contact.html" class="btn btn-primary">Discuss a diagnostic</a>
+          <a href="/contact.html" class="btn btn-green">Start a Conversation</a>
+          <a href="/diagnostic.html#sample" class="btn btn-outline-light">Forward the Sample Diagnostic</a>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a href="/" class="brand-logo-link" aria-label="CEOM Consulting Home"><img src="/ceom-consulting-logo-dark.png" alt="CEOM Consulting" width="600" height="268" class="footer-logo-img" /></a>
+        <a href="/" class="brand-logo-link" aria-label="CEOM Consulting Home">
+          <img src="/ceom-consulting-logo-dark.png" alt="CEOM Consulting" width="600" height="268" class="footer-logo-img" />
+        </a>
         <p class="footer-note">
-          Helping leaders find out why capable people struggle to get important work done—and what to
-          change first.
+          CEOM Consulting helps organizations recover capacity, use AI thoughtfully and develop the
+          judgment to keep improving.
         </p>
       </div>
-
       <div class="footer-col">
         <h4>Navigation</h4>
         <ul>
+          <li><a href="/#approach">Our Approach</a></li>
           <li><a href="/diagnostic.html">Diagnostic</a></li>
           <li><a href="/how-we-help.html">How We Help</a></li>
           <li><a href="/team.html">Our Team</a></li>
-          <li><a href="/contact.html">Discuss a diagnostic</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
-        <h4>Related Resources</h4>
+        <h4>Related resources</h4>
         <ul>
           <li><a href="https://cognitivedebt.io" target="_blank" rel="noopener noreferrer">CognitiveDebt.io</a></li>
           <li><a href="https://ceompublishing.com" target="_blank" rel="noopener noreferrer">CEOM Publishing</a></li>
           <li><a href="https://www.jimkoetting.com" target="_blank" rel="noopener noreferrer">JimKoetting.com</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
-        <h4>Contact &amp; Legal</h4>
+        <h4>Direct Contact</h4>
         <ul>
           <li><a href="mailto:me@jimkoetting.com">me@jimkoetting.com</a></li>
-          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/contact.html?interest=cohort">Leadership Cohort Inquiry</a></li>
         </ul>
       </div>
     </div>
-
     <div class="container footer-bottom">
       <span>&copy; <span id="year">2026</span> CEOM Consulting. All rights reserved.</span>
     </div>
   </footer>
 
-  <script src="/site.js?v=20261228"></script>
+  <script src="/site.js?v=20261228v2"></script>
 </body>
 </html>
